@@ -1,0 +1,109 @@
+
+.sale {
+    margin-top: 6.4rem;
+    width: 100%;
+    min-height: 32rem;
+    display: flex;
+    background-color: var(--cream);
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+}
+
+.sale-img {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    z-index: 1;
+}
+
+.sale-img img {
+    max-height: 32rem;
+    object-fit: contain;
+}
+
+.sale-content {
+    position: absolute; /* Вырываем контент из общего потока, чтобы он ориентировался строго по центру секции .sale */
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%); /* Идеальное центрирование по осям X и Y */
+    text-align: center;
+    z-index: 2; /* Текст гарантированно поверх картинок, если экраны будут узкими */
+    width: 100%;
+    max-width: 50rem; /* Ограничиваем ширину текста, чтобы он не наезжал на зерна */
+    padding: 0 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sale-content h3 {
+    font-family: var(--font-poppins);
+    font-size: 3.2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: var(--brown);
+}
+
+.sale-content p {
+    margin: 0;
+    font-family: var(--font-poppins);
+    font-size: 1.6rem;
+    color: var(--brown);
+}
+
+.block {
+    margin-top: 2.4rem;
+    display: flex;
+    gap: 1.2rem;
+    align-items: center;
+    width: 51rem;
+    
+}
+
+.block input {
+    background: var(--white);
+    outline: none;
+    border: 0;
+    border-radius: 10rem;
+    width: 100%;
+    font-family: var(--font-poppins);
+    padding: 1rem 1.6rem 1rem 5rem;
+}
+
+.block button {
+    background: var(--brown);
+    outline: none;
+    border: 0;
+    border-radius: 10rem;
+    width: 13.8rem;
+    font-family: var(--font-poppins);
+    padding: 1rem;
+    color: var(--white);
+    flex-shrink: 0;
+    transition: transform 0.2s ease;
+
+    &:hover {
+        transform: scale(1.1);
+    }
+}
+
+.block img {
+    position: relative;
+}
+
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex: 1;
+}
+
+.input-icon {
+    position: absolute;
+    left: 3.7rem;        /* отступ иконки от левого края */
+    width: 2rem;
+    height: 2rem;
+    pointer-events: none;
+}

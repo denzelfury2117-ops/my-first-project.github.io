@@ -1,0 +1,59 @@
+.slider-window {
+    width: 100%;
+    overflow: hidden;
+    padding: 2.0rem 0;
+}
+
+.reviews-titles {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    padding-top: 6.4rem;
+    margin-bottom: 3.2rem;
+    color: var(--brown);
+}
+
+.reviews-title1 {
+    font-family: var(--font-reggae);
+    font-size: 3.2rem;
+    font-weight: 300;
+}
+
+.reviews-title2 {
+    margin-top: 1.2rem;
+    font-family: var(--font-pfd);
+    font-size: 3.2rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.all-cards {
+    display: flex;
+    gap: 4.0rem; 
+    padding: 0;
+    transition: transform 0.4s ease-in-out;
+    width: max-content; 
+    margin: 0;
+}
+
+.review-dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.8rem;             
+  margin-top: 3rem;   
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background-color: #a3a3a3;
+  border-radius: 50%;   
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.dot.active {
+  background-color: #332a21;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); 
+}

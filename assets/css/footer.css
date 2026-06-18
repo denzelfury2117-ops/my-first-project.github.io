@@ -1,0 +1,93 @@
+.footer {
+    background-color: var(--brown); 
+    padding: 6rem 0;
+}
+
+.footer-inner {
+    max-width: 144rem;
+    margin: 0 auto;
+    padding: 0 8rem;
+    display: flex;
+    gap: 4rem;
+    align-items: flex-start;
+}
+
+
+.footer-logo {
+    flex: 1.2;
+    font-family: var(--font-pfd);
+    font-weight: 600;
+}
+
+.footer-logo span {
+    font-family: var(--font-serif); 
+    font-size: 2.8rem;
+    color: var(--white);
+    text-transform: capitalize;
+}
+
+
+.footer-col {
+    flex: 1;
+}
+
+.footer-col h4,
+.footer-social h4 {
+    font-family: var(--font-pfd);
+    font-size: 2rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--white);
+    margin-bottom: 2.4rem;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.footer-col ul li a {
+    font-family: var(--font-poppins);
+    font-size: 1.4rem;
+    color: var(--white);
+    text-decoration: none;
+    opacity: 0.75;
+    transition: opacity 0.2s;
+}
+
+.footer-col ul li a:hover {
+    opacity: 1;
+}
+
+
+.footer-social {
+    flex: 1;
+    
+}
+
+.social-icons {
+    display: flex;
+    gap: 1.6rem;
+    align-items: center;
+}
+
+.social-icons a img {
+    width: 2rem;
+    height: 2rem;
+    filter: brightness(0) invert(1); 
+    opacity: 0.75;
+    transition: opacity 0.2s;
+    transition: transform 0.2s ease;
+
+    &:hover {
+        transform: scale(1.5);
+    }
+}
+
+.social-icons a:hover img {
+    opacity: 1;
+}

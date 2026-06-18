@@ -1,0 +1,52 @@
+@import "header.css";
+@import "nav.css";
+@import "hero.css";
+@import "btn.css";
+@import "categories.css";
+@import "special.css";
+@import "menu-title.css";
+@import "menu-slider.css";
+@import "single-coffee-card.css";
+@import "banner.css";
+@import "reviews.css";
+@import "review-cards.css";
+@import "sale.css";
+@import "footer.css";
+
+
+
+
+
+:root {
+    --white: #FFFFFF;
+    --cream: #E2D9C8;
+    --brown: #30261C;
+    --light-cream: #F1F0EE;
+    --light-brown: #544A3E;
+    --dark-brown: #2A0000;
+
+
+    --font-pfd: 'Playfair Display', serif;
+    --font-poppins: 'Poppins', sans-serif;
+    --font-outfit: 'Outfit', sans-serif;
+    --font-reggae: 'Reggae One', sans-serif;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    margin: 0;
+    font-size: 1.8rem;
+
+    background-color: var(--light-cream);
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    margin: 0;
+}

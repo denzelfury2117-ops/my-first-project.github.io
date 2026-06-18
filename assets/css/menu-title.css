@@ -1,0 +1,10 @@
+.menu-title {
+    padding: 8rem;
+    font-family: var(--font-pfd);
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 3.2rem;
+
+    color: var(--brown);
+}

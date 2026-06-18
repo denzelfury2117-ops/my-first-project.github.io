@@ -1,0 +1,22 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5.5rem 23.8rem;
+    
+}
+
+.header-logo {
+    display: flex;
+    font-family: var(--font-pfd);
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--white);
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.nav-item {
+    font-family: var(--font-poppins);
+    
+}
